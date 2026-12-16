@@ -4,14 +4,30 @@
     "name": "Illia Dolbnia",
     "url": "https://github.com/Gmust"
   },
-  "description": "Consensus code review for Claude Code: two fresh-context reviewers argue each finding to agreement.",
+  "description": "Consensus code review for Claude Code, and task-loop: from a task to reviewed, ready-to-commit code.",
   "plugins": [
     {
       "name": "dual-review",
       "source": "./",
       "description": "Two independent reviewers review your change in parallel and re-review a shared fix list until both agree. Optionally applies and verifies the fixes.",
       "category": "code-review",
-      "tags": ["code-review", "security", "subagents"]
+      "tags": [
+        "code-review",
+        "security",
+        "subagents"
+      ]
+    },
+    {
+      "name": "task-loop",
+      "source": "./plugins/task-loop",
+      "description": "Takes a task from PR review comments, an issue or plain text through plan, implementation and clean-context review rounds at a depth you pick, then asks before committing. Uses dual-review.",
+      "category": "workflow",
+      "tags": [
+        "workflow",
+        "code-review",
+        "subagents",
+        "pull-request"
+      ]
     }
   ]
 }

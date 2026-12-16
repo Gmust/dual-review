@@ -1,0 +1,14 @@
+{
+  "name": "task-loop",
+  "displayName": "Task Loop",
+  "description": "Takes a task from PR review comments, an issue or plain text through plan, implementation and clean-context review rounds (dual-review and /code-review) at a depth you pick, then asks before committing.",
+  "author": {
+    "name": "Illia Dolbnia",
+    "url": "https://github.com/Gmust"
+  },
+  "homepage": "https://github.com/Gmust/dual-review/tree/main/plugins/task-loop",
+  "repository": "https://github.com/Gmust/dual-review",
+  "license": "MIT",
+  "keywords": ["workflow", "code-review", "subagents", "pull-request", "git"],
+  "dependencies": ["dual-review"]
+}

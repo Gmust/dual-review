@@ -63,6 +63,9 @@ claude plugin install dual-review@dual-review
 Если имя `/dual-review` уже занято другой командой, используй полное
 `/dual-review:dual-review`.
 
+Его могут запускать и другие скиллы, например task-loop. Claude сказано не
+запускать его самому на обычную просьбу «сделай ревью».
+
 Отчёт начинается со счёта, например `To fix: 2 (1 blocker, 1 major)`, или
 прямо пишет `Nothing to fix.` Дальше идут разделы:
 
@@ -95,6 +98,21 @@ claude plugin install dual-review@dual-review
 
 Подробности, таблица глубины, настройка через `REVIEW.md` и установка без
 плагинов описаны в [английском README](README.md).
+
+## task-loop: от задачи до готового коммита
+
+[task-loop](plugins/task-loop) — второй плагин в этом маркетплейсе, работает
+поверх dual-review. Дай ему комментарии к PR, issue или задачу текстом: он
+составит план, реализует, прогонит ревью в чистых сессиях (dual-review, потом
+`/code-review`) с выбранной тобой глубиной, попросит ручную проверку, если она
+нужна, и остановится на готовом к коммиту коде. Без твоего «да» не коммитит.
+
+```
+/plugin install task-loop@dual-review
+/task-loop pr 123
+```
+
+Подробнее: [plugins/task-loop/README.md](plugins/task-loop/README.md).
 
 ## Без системы плагинов
 
