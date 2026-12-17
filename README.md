@@ -1,5 +1,11 @@
 # Dual Review for Claude Code
 
+> **Moved.** The maintained `dual-review` (2.3.0 and later) and `task-loop` now
+> live in [Gmust/setup-agentic-workflow-plugin](https://github.com/Gmust/setup-agentic-workflow-plugin)
+> (marketplace `gmust-plugins`): `/plugin marketplace add Gmust/setup-agentic-workflow-plugin`,
+> then `/plugin install dual-review@gmust-plugins` or `task-loop@gmust-plugins`.
+> This repository is no longer updated.
+
 [Русская версия](README.ru.md)
 
 `/dual-review` is a code review command for [Claude Code](https://code.claude.com).
@@ -168,21 +174,6 @@ rounds plus 2 verify rounds; most need fewer. A small change typically takes
   reviewers look for, severity, output format) or
   `skills/dual-review/SKILL.md` (scope, depth rules, round logic), then
   install from your fork.
-
-## task-loop: from a task to a ready commit
-
-[task-loop](plugins/task-loop) is a second plugin in this marketplace, built on
-dual-review. Give it PR review comments, an issue or a plain-text task: it
-plans, implements, runs clean-context review rounds (dual-review, then
-`/code-review`) at a depth you pick, asks you for manual checks when needed,
-and stops with the code ready to commit. It never commits without asking.
-
-```
-/plugin install task-loop@dual-review
-/task-loop pr 123
-```
-
-See [plugins/task-loop/README.md](plugins/task-loop/README.md).
 
 ## Install without the plugin system
 

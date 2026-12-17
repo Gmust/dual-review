@@ -4,7 +4,7 @@
     "name": "Illia Dolbnia",
     "url": "https://github.com/Gmust"
   },
-  "description": "Consensus code review for Claude Code, and task-loop: from a task to reviewed, ready-to-commit code.",
+  "description": "Consensus code review for Claude Code. Moved: the maintained version is in Gmust/setup-agentic-workflow-plugin (gmust-plugins).",
   "plugins": [
     {
       "name": "dual-review",
@@ -15,18 +15,6 @@
         "code-review",
         "security",
         "subagents"
-      ]
-    },
-    {
-      "name": "task-loop",
-      "source": "./plugins/task-loop",
-      "description": "Takes a task from PR review comments, an issue or plain text through plan, implementation and clean-context review rounds at a depth you pick, then asks before committing. Uses dual-review.",
-      "category": "workflow",
-      "tags": [
-        "workflow",
-        "code-review",
-        "subagents",
-        "pull-request"
       ]
     }
   ]
